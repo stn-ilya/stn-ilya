@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 632 268" width="632" height="268" role="img" aria-label="About Ilya Sotoodenia">
+  <rect x="0.75" y="0.75" width="630.5" height="266.5" rx="18" fill="#111620" stroke="#242E3F" stroke-width="1.1"/>
+
+  <!-- Section label -->
+  <circle cx="34" cy="38" r="3.5" fill="#F5B942">
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="3.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="47" y="42" font-family="'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#6D7A8F" letter-spacing="2">ABOUT</text>
+
+  <!-- Concise editorial headline -->
+  <text x="30" y="82" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="700" fill="#F3F6FB" letter-spacing="-0.4">Code, interactive worlds, and clean craft.</text>
+
+  <!-- Three calm lines -->
+  <text x="30" y="118" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#9AA6B8">Computer Engineering undergrad at <tspan fill="#F3F6FB" font-weight="600">Arak University</tspan>, focused on</text>
+  <text x="30" y="142" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#9AA6B8">practical software engineering, <tspan fill="#F3F6FB" font-weight="600">Unity &amp; VR</tspan> game development,</text>
+  <text x="30" y="166" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#9AA6B8">and thoughtful digital design — with hands-on TA &amp; XR experience.</text>
+
+  <!-- Subtle divider -->
+  <line x1="30" y1="194" x2="602" y2="194" stroke="#1C2432" stroke-width="1"/>
+
+  <!-- 3 sleek metric pills -->
+  <g transform="translate(30, 210)">
+    <rect width="176" height="36" rx="10" fill="rgba(245,185,66,0.14)" stroke="rgba(245,185,66,0.34)" stroke-width="1"/>
+    <text x="16" y="22.5" font-family="'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F5B942">4× TA</text>
+    <text x="68" y="22.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#9AA6B8">CS &amp; EE Labs</text>
+  </g>
+  <g transform="translate(220, 210)">
+    <rect width="186" height="36" rx="10" fill="rgba(56,189,248,0.13)" stroke="rgba(56,189,248,0.34)" stroke-width="1"/>
+    <text x="16" y="22.5" font-family="'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#38BDF8">XR / VR</text>
+    <text x="80" y="22.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#9AA6B8">Flight &amp; Haptics</text>
+  </g>
+  <g transform="translate(420, 210)">
+    <rect width="182" height="36" rx="10" fill="#151B27" stroke="#242E3F" stroke-width="1"/>
+    <text x="16" y="22.5" font-family="'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#F3F6FB">2023–27</text>
+    <text x="82" y="22.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#9AA6B8">B.Sc. Student</text>
+  </g>
+</svg>
